@@ -1,0 +1,18 @@
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+creating Makefile
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260105-36492-n4f95e sitelibdir\=./.gem.20260105-36492-n4f95e clean
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260105-36492-n4f95e sitelibdir\=./.gem.20260105-36492-n4f95e
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260105-36492-n4f95e sitelibdir\=./.gem.20260105-36492-n4f95e install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260105-36492-n4f95e/racc
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260105-36492-n4f95e sitelibdir\=./.gem.20260105-36492-n4f95e clean

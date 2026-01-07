@@ -1,0 +1,26 @@
+block in append_cflags: checking for whether -std=c99 is accepted as CFLAGS... -------------------- yes
+
+"gcc -o conftest -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0/x86_64-linux -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0/ruby/backward -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0 -I.    -g -O2 -fPIC conftest.c  -L. -L/home/student/.rbenv/versions/2.7.8/lib -Wl,-rpath,/home/student/.rbenv/versions/2.7.8/lib -L. -fstack-protector-strong -rdynamic -Wl,-export-dynamic     -Wl,-rpath,/home/student/.rbenv/versions/2.7.8/lib -L/home/student/.rbenv/versions/2.7.8/lib -lruby  -lm   -lc"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: int main(int argc, char **argv)
+4: {
+5:   return !!argv[argc];
+6: }
+/* end */
+
+"gcc -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0/x86_64-linux -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0/ruby/backward -I/home/student/.rbenv/versions/2.7.8/include/ruby-2.7.0 -I.    -g -O2 -fPIC  -std=c99 -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: int main(int argc, char **argv)
+4: {
+5:   return !!argv[argc];
+6: }
+/* end */
+
+--------------------
+

@@ -1,0 +1,15 @@
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+/home/student/.rbenv/versions/2.7.8/bin/ruby -I /home/student/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260107-31293-17jv7v8.rb extconf.rb
+creating Makefile
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make "DESTDIR=" clean
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make "DESTDIR="
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 websocket_mask.so ./.gem.20260107-31293-1afjx01

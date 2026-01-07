@@ -1,0 +1,15 @@
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+/home/student/.rbenv/versions/2.7.8/bin/ruby -I /home/student/.rbenv/versions/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260107-31293-geksmy.rb extconf.rb
+creating Makefile
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR=" clean
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR="
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/student/redmine-5.1.3/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260107-31293-1ctylhf/racc
